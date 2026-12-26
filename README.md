@@ -2,7 +2,8 @@
 
 The household's shared look: one set of design tokens and base components
 for every program on a Laib box (Laib's pages, Homes, Abstimmung, the
-archive). Why and the rules: [ADR 0001](docs/adr/0001-one-shared-design.md).
+archive). Why and the rules: [ADR 0001](docs/adr/0001-one-shared-design.md);
+how a page is put together: [ADR 0002](docs/adr/0002-page-patterns.md).
 
 - `tokens.css`: colours for dark and light, type, spacing, radius, as CSS
   custom properties. Dark first, light when the device is; force one with

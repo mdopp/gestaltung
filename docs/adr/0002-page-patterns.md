@@ -4,8 +4,9 @@ Applies when you build or change a page a family member sees, in the Homes app
 (`mdopp/homes-android`) or in Homes' web pages, or when you are about to add a
 box, a chip, a corner radius, a heading size or a colour to one.
 
-- **Status:** proposed, 2026-12-26. Derived from the app's „Hören“ (4.1.43-dev.1047), which the
-  owner saw and called „viel besser“, and from the prototype of the head.
+- **Status:** accepted, 2026-12-26 (the owner, after a page showing each pattern: „Die Muster sollen ab
+  jetzt gelten.“, and for the app's other parts and the web pages too). Derived from the app's
+  „Hören“ (4.1.43-dev.1047) and from the prototype of the head.
 - **Deciders:** the owner (mdopp)
 
 ## Context
