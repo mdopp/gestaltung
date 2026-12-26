@@ -22,9 +22,11 @@ var colourUse = map[string]string{
 	"accent": "Hauptaktion, Links", "accent-ink": "Text auf Akzent", "accent-soft": "Fragen-Hintergrund",
 	"ok": "In Ordnung", "ok-soft": "In Ordnung, Grund", "warn": "Bald handeln", "warn-soft": "Bald handeln, Grund",
 	"bad": "Gestört", "bad-soft": "Gestört, Grund",
+	"homes": "Homes, nur im Zeichen", "area-listen": "Hören", "area-watch": "Sehen", "area-paper": "Papier",
+	"area-shop": "Einkauf", "area-people": "Menschen",
 }
 
-var order = []string{"bg", "panel", "card", "edge", "line", "ink", "muted", "faint", "accent", "accent-ink", "accent-soft", "ok", "ok-soft", "warn", "warn-soft", "bad", "bad-soft"}
+var order = []string{"bg", "panel", "card", "edge", "line", "ink", "muted", "faint", "accent", "accent-ink", "accent-soft", "ok", "ok-soft", "warn", "warn-soft", "bad", "bad-soft", "homes", "area-listen", "area-watch", "area-paper", "area-shop", "area-people"}
 
 type swatch struct{ Name, Value, Use string }
 
