@@ -25,7 +25,7 @@ html{background:var(--bg)}
 .head.large .home{display:block;flex:0 0 100%;height:144px;text-align:center;font-size:2.375rem;font-weight:700;line-height:1.2;color:var(--ink)}
 .head.large .home>svg{display:block;width:60px;height:60px;margin:var(--space-2) auto var(--space-1)}
 .head.large .home::after{content:"";display:block;width:44px;height:3px;margin:var(--space-3) auto 0;border-radius:2px;background:var(--homes)}
-.head.large h1{flex:0 1 auto;font-size:var(--text-page)}
+.head.large h1{flex:0 1 auto;max-width:calc(100% - 96px);font-size:var(--text-page)}
 
 /* field: the one surface to search or add on (ADR 0002, 2): the magnifier or nothing at its start, the plus inside at its end. */
 .field{display:flex;align-items:center;gap:var(--space-2);min-height:52px;padding:0 var(--space-4);border-radius:var(--radius-m);background:var(--card);color:var(--muted)}
