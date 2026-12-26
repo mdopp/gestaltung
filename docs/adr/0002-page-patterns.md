@@ -1,0 +1,66 @@
+# ADR 0002 — The patterns every family page is built from
+
+Applies when you build or change a page a family member sees, in the Homes app
+(`mdopp/homes-android`) or in Homes' web pages, or when you are about to add a
+box, a chip, a corner radius, a heading size or a colour to one.
+
+- **Status:** proposed, 2026-12-26. Derived from the app's „Hören“ (4.1.43-dev.1047), which the
+  owner saw and called „viel besser“, and from the prototype of the head.
+- **Deciders:** the owner (mdopp)
+
+## Context
+
+ADR 0001 gave every program the same colours. It says nothing about how a page
+is put together, so pages still differ: the app has two heading sizes for the
+same thing (`Text.Homes.Seite` 30sp, `Text.Homes.Headline` 22sp), most of its
+settings screens wrap everything in cards, and Homes' web pages use more than
+ten different corner radii. The owner opens pages from icons on the home screen
+as often as from Homes' start page, and wants to see each time that he is in Homes.
+
+## Decision
+
+1. **Head.** Opened from outside (an icon, a link), a page begins with the mark,
+   „Homes“, a green line and the page's name, centred, the line in the optical
+   middle of the two names. Scrolling shrinks it to one row: the mark turns into
+   the area's sign at the top left, the name beside it, then the field. It snaps
+   to one of the two, never rests between them. Opened from Homes, it starts small.
+2. **One field, the plus inside it.** Searching and adding share one surface. No
+   second button beside it. A page with nothing to search or add has none.
+3. **Parts of a page are words in a row,** the shown one in ink with a short
+   accent line below, the others muted. No chips, no segmented control. At most
+   five. They stay in sight while scrolling.
+4. **Rows have no boxes.** A picture or sign, a name, at most one muted line, at
+   most one or two actions at the end. Space separates them, not lines.
+5. **A card is for one thing you act on:** a device you switch, a question you
+   answer, the one offer on top. Never a wrapper around a section or a list.
+6. **Things with a picture stand in a row that runs to the screen's edge,** so the
+   cut one says that there is more; the section's arrow opens all of them.
+7. **Every colour has one job.** Accent (orange): here you can do something, or
+   this is chosen. The area's colour: where you are, in its sign only. Green: Homes
+   itself. The colours of a cover or photo: the content, as a glow behind it. Status
+   colours: only a status. Everything else is ink, muted and the ground.
+8. **Three shapes.** 16 for fields, cards and pictures, 12 for what is small or
+   inside another, round for people, bands and the play button. No other radius.
+9. **Type.** Name of the page 30, section 22, name of a thing 17, line below it
+   15, small print 13; „Homes“ in the large head 36 to 40. Bold for names only.
+10. **Space** in steps of 8, 12, 16, 24, 32; 24 at the screen's sides. What belongs
+    together stands closer than what does not.
+11. **A message is said once, where it happened.** Good news goes by itself after a
+    few seconds; a problem stays, in one sentence with the next step. An empty part
+    says what will stand there, or is not there at all.
+12. **What you need all the time is at the bottom:** what plays, the main button of a
+    form. It reaches the screen's edge; its buttons stay clear of the home gesture.
+
+Exceptions are content: a calendar colour the person chose, a chart's series, a map.
+
+## Consequences
+
+- Tokens to add here before the pages move: the areas' colours (today only in the
+  app's `colors.xml`, and not yet checked for the light theme), the three radii and
+  the type sizes above. ADR 0001's contrast test covers the new colours too.
+- `components.css` gets the head, the field, the parts and the row; `.card` stays
+  for rule 5 and `.pill` for a status only.
+- Pages move one area at a time, each with pictures for the owner first: Hören,
+  Sehen, Einkauf, then the app's other screens, then Homes' web pages. A page that
+  has not moved is no mistake; a new page follows the rules from the start.
+- Settings screens lose most of their cards and become rows under section names.
