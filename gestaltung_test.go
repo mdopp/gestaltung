@@ -34,6 +34,8 @@ var textPairs = func() []pair {
 		pair{"bad", "bad-soft/card", 4.5},
 		pair{"muted", "line/card", 4.5},
 		pair{"faint", "card", 3},
+		pair{"homes", "bg", 3}, pair{"area-listen", "bg", 3}, pair{"area-watch", "bg", 3},
+		pair{"area-paper", "bg", 3}, pair{"area-shop", "bg", 3}, pair{"area-people", "bg", 3},
 		pair{"faint", "bg", 3},
 	)
 	return p

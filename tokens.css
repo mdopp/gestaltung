@@ -2,7 +2,8 @@
    Dark first, light when the device is, and either one forced with
    data-theme="light" | "dark" on any element. Programs use these names and
    carry no colour literals of their own.
-   --faint and --edge are for borders and icons, never for text. */
+   --faint and --edge are for borders and icons, never for text.
+   --homes and --area-*: where you are, in a sign only (ADR 0002, rule 7). */
 :root,[data-theme="dark"]{
   color-scheme:dark;
   --bg:#070709;
@@ -22,6 +23,12 @@
   --warn-soft:rgba(245,158,11,.14);
   --bad:#ef5350;
   --bad-soft:rgba(239,83,80,.14);
+  --homes:#3ddc84;
+  --area-listen:#22d3ee;
+  --area-watch:#a78bfa;
+  --area-paper:#fbbf24;
+  --area-shop:#fb923c;
+  --area-people:#f472b6;
 }
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
   color-scheme:light;
@@ -42,6 +49,12 @@
   --warn-soft:rgba(161,74,7,.10);
   --bad:#b91c1c;
   --bad-soft:rgba(185,28,28,.10);
+  --homes:#15803d;
+  --area-listen:#0e7490;
+  --area-watch:#6d28d9;
+  --area-paper:#a16207;
+  --area-shop:#c2410c;
+  --area-people:#be185d;
 }}
 [data-theme="light"]{
   color-scheme:light;
@@ -62,6 +75,12 @@
   --warn-soft:rgba(161,74,7,.10);
   --bad:#b91c1c;
   --bad-soft:rgba(185,28,28,.10);
+  --homes:#15803d;
+  --area-listen:#0e7490;
+  --area-watch:#6d28d9;
+  --area-paper:#a16207;
+  --area-shop:#c2410c;
+  --area-people:#be185d;
 }
 /* Type, spacing, radius: the same in both themes. */
 :root{
@@ -70,6 +89,10 @@
   --text-m:1rem;
   --text-l:1.2rem;
   --text-xl:1.6rem;
+  --text-line:.9375rem;
+  --text-name:1.0625rem;
+  --text-section:1.375rem;
+  --text-page:1.875rem;
   --leading:1.5;
   --space-1:4px;
   --space-2:8px;
@@ -77,8 +100,8 @@
   --space-4:16px;
   --space-5:24px;
   --space-6:32px;
-  --radius-s:8px;
-  --radius-m:14px;
+  --radius-s:12px;
+  --radius-m:16px;
   --radius-pill:999px;
   --touch:44px;
   --measure:40rem;

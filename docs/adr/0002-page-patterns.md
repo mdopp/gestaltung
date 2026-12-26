@@ -27,6 +27,11 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
    to one of the two, never rests between them. Opened from Homes, it starts small.
 2. **One field, the plus inside it.** Searching and adding share one surface. No
    second button beside it. A page with nothing to search or add has none.
+   Searching works the same everywhere (owner, 2026-12-26): the magnifier at the
+   start, the hint says what can be found, what is found takes the page's place
+   while typing, an emptied field brings the page back. Upper case, umlauts and
+   a part of a word are enough. No „Suchen“ button. Nothing found is one sentence
+   in that place. Only a search that asks a service on the internet waits for Enter.
 3. **Parts of a page are words in a row,** the shown one in ink with a short
    accent line below, the others muted. No chips, no segmented control. At most
    five. They stay in sight while scrolling.
