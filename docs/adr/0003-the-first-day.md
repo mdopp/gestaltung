@@ -35,11 +35,13 @@ change; what a page says about itself changes together with the page.
 7. **Only what works for this person is shown.** A guest, a member and an
    admin see the same pages with fewer or more parts, never a locked door.
 
-8. **Explaining takes away before it adds.** A page that is not understood first
-   loses something: a second way to the same thing, a word, a level. Then a
-   better name, sign or order. A sentence of explanation is the last resort. A
-   change made for this record leaves a page with no more elements than before,
-   and it looks better than before, or it is not made.
+8. **An explanation that helps stays.** What a page says about itself, a hint
+   under a heading or a line under a tile, is not clutter: it is what makes the
+   page easy (the owner, 2026-12-27, when a sketch had taken the start page's
+   hints away: „Warum sollten die Erklärungen wegfallen? Die waren sehr
+   hilfreich!“). Simpler means fewer ways, levels and doubles, not fewer helpful
+   words. An existing hint goes only with the owner's yes. A visual change still
+   leaves the page better looking and no harder to understand, or it is not made.
 
 ## How it is held
 
