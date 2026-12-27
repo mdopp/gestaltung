@@ -3,9 +3,10 @@
 Applies when you build or change anything a family member or a guest uses:
 a page, a feature, a permission, an empty list, a gesture.
 
-- **Status:** proposed, 2026-12-27. The owner on the guided start for new
-  members of the household: it should become part of the core of the
-  development and a design guideline, not a page of its own.
+- **Status:** accepted, 2026-12-27 (the owner: yes, and the visual changes must
+  not make the system more complicated, but at the same time more appealing and
+  more self-explanatory). The guided start for new members of the household
+  becomes part of the core of the development, not a page of its own.
 - **Deciders:** the owner (mdopp)
 
 ## Context
@@ -34,11 +35,17 @@ change; what a page says about itself changes together with the page.
 7. **Only what works for this person is shown.** A guest, a member and an
    admin see the same pages with fewer or more parts, never a locked door.
 
+8. **Explaining takes away before it adds.** A page that is not understood first
+   loses something: a second way to the same thing, a word, a level. Then a
+   better name, sign or order. A sentence of explanation is the last resort. A
+   change made for this record leaves a page with no more elements than before,
+   and it looks better than before, or it is not made.
+
 ## How it is held
 
 - A new or changed page has a test and a picture of its first day: a new
   account, nothing in it, no permission given. The picture is in the pull
-  request, beside the one with content.
+  request, beside the one with content. A visual change shows before and after.
 - The guest's and the member's first day are run through from the code to the
   first useful tap before a release that touches them. The count of taps is
   written down and does not grow without a reason.
@@ -48,5 +55,5 @@ change; what a page says about itself changes together with the page.
 
 - homes#425 and homes-android#314 are closed; their parts are built anew inside
   the pages they belong to: the way in, „Für dich“, the empty parts.
-- Existing pages are checked once against 1 to 7; what falls short is fixed
+- Existing pages are checked once against 1 to 8; what falls short is fixed
   area by area, as with ADR 0002.
