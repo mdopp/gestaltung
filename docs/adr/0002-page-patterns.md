@@ -56,6 +56,18 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
     says what will stand there, or is not there at all.
 12. **What you need all the time is at the bottom:** what plays, the main button of a
     form. It reaches the screen's edge; its buttons stay clear of the home gesture.
+13. **A favourite is a star, everywhere** (owner, 2026-12-27: it should be done
+    the same way everywhere, with a star for example). The empty star at the end
+    of a row or beside a name makes the thing a favourite, the filled one in the
+    accent takes it back; one tap, said at once, and the row's own tap does what
+    it always does. No heart, no check mark, no separate mode for choosing. The
+    word is „Favoriten“. A favourite stands at the top of its page or on the
+    start screen, and the page says so where it is empty.
+14. **Holding a thing offers what else can be done with it,** the same in every
+    list: favourite or not, onto the phone's home screen, everything about it.
+    What lands there already knows its thing, nothing is picked again. A tile or
+    a page that has only the home screen to offer asks for that at once. Held is
+    never the only way (ADR 0003 §6).
 
 Exceptions are content: a calendar colour the person chose, a chart's series, a map.
 
