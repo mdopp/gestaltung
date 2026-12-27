@@ -68,6 +68,14 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
     What lands there already knows its thing, nothing is picked again. A tile or
     a page that has only the home screen to offer asks for that at once. Held is
     never the only way (ADR 0003 §6).
+15. **Everything exists once** (owner, 2026-12-27: „Es gilt immer: single source
+    of truth“). The same thing looks and works the same wherever it stands: one
+    search field, one sheet from below for every question and choice, one list
+    of the speakers, one word for one thing („Fertig“, „Schließen“). Who needs
+    it a second time uses the first one and extends it there; a page has no
+    back arrow of its own beside the phone's. Each program checks what a
+    program can check (the app's `scripts/einmal.py`, Homes' `ratchet.py`); a
+    copy written differently is found by looking for the existing one first.
 
 Exceptions are content: a calendar colour the person chose, a chart's series, a map.
 
