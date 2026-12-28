@@ -76,6 +76,21 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
     back arrow of its own beside the phone's. Each program checks what a
     program can check (the app's `scripts/einmal.py`, Homes' `ratchet.py`); a
     copy written differently is found by looking for the existing one first.
+16. **What looks like a part is one** (owner, 2026-12-28: „Warum öffnet
+    Automatisierungen in einem neuen Fenster statt als Tab wie es angezeigt
+    wird?“). A word in the row of parts (rule 3) changes what stands below it;
+    head, row and scrolled place stay, and back leaves the page, not the part.
+    What opens a page of its own is a row with an arrow or a button.
+17. **Where a thing comes from is where it goes.** What is opened from the
+    bottom edge (what plays, a sheet) comes up from there and goes down again;
+    every other page comes from the side. Back leads to where one was: from an
+    icon on the home screen to the home screen, never through Homes' start page.
+18. **A sheet scrolls first and closes second** (owner, 2026-12-28). Pulled down
+    in the middle of its content it scrolls up; only at its top does it close.
+    It opens at its full height, not half.
+
+The app checks 16 to 18 on its real screens (`ReiterTest`, `KopfTest`,
+`scripts/einmal.py`): a rule without a check is a wish.
 
 Exceptions are content: a calendar colour the person chose, a chart's series, a map.
 
