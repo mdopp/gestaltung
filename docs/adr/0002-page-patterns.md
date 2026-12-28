@@ -89,8 +89,44 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
     in the middle of its content it scrolls up; only at its top does it close.
     It opens at its full height, not half.
 
+19. **One way to add.** Where things can be searched and added, the plus stands in
+    the field and opens a page or a sheet with a field for the name, a link works in
+    the same field. Where nothing is searched, one button under the thumb does it.
+    Never both, never a second button for the same thing further down.
+20. **One row of controls.** The field first, the parts below it, the sign for the
+    order at the parts' end. What is shown once is not shown again beside it.
+21. **A sheet is a menu or a question.** A menu is rows, each with its sign and a
+    name, and has no filled button. A question is one sentence and at most two
+    buttons, the one that does it filled, the other quiet. Nothing on a page or
+    sheet has two filled buttons.
+22. **What takes away stands last,** apart and in the warning colour, and asks once,
+    the same way everywhere. „Rückgängig“ where that is possible is better than a
+    question.
+23. **„›“ leads to a page, „▸“ unfolds here.** „›“ stands only where rows that lead
+    somewhere and rows that do not stand together.
+24. **The name says what is inside,** on the tile, the head and the button that
+    leads there: the same word. What is new or waits is on top.
+25. **One sign for one kind of thing,** wherever it stands; a thing without a
+    picture shows its kind's sign, never an empty square.
+26. **Buttons and headings are written like sentences,** never in capitals.
+27. **Text from elsewhere names its source** with a link to the original.
+28. **A decision says the benefit first.** Its title is what the person gains or
+    loses; version, number and service are one quiet line below. Who asks and
+    whether it can be taken back is said on the card, not behind „Mehr“.
+
 The app checks 16 to 18 on its real screens (`ReiterTest`, `KopfTest`,
 `scripts/einmal.py`): a rule without a check is a wish.
+
+**The walk.** Rules 19 to 28 come from the first walk through every page (owner,
+2026-12-28: „so etwas ist wirklich wertvoll. Wie stellen wir sicher dass so etwas
+regelmäßig passiert und zwar in dieser Qualität?“). What a program can count, it
+checks at every change; what is illogical needs eyes on all pages at once. So on the
+first of every month, and before a fixed version of the app is tagged, all pages of
+the app and of Laib are laid side by side and asked the same questions (laib
+`werkstatt/guide/skills/rundgang`). The owner gets every finding with a proposal,
+without a limit; nothing is rebuilt before his yes. What he accepts becomes a rule
+here and, where a program can hold it, a check; a page he looked at and kept is
+noted, so it does not come back.
 
 Exceptions are content: a calendar colour the person chose, a chart's series, a map.
 
