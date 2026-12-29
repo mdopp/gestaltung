@@ -15,17 +15,17 @@ func TestDisplays(t *testing.T) {
 		t.Fatal(err)
 	}
 	d := Displays()
-	if len(d.Reiter) != 4 || !slices.Contains(d.Reiter, "Menü") {
-		t.Errorf("tabs %q: rule 3 allows five, the page has room for four", d.Reiter)
+	if len(d.Reiter) > 5 || !slices.Contains(d.Reiter, "Menü") || len(d.Zeichen) != 1 || d.Zeichen["Menü"] == "" {
+		t.Errorf("tabs %q, signs %q: rule 3 allows five, and one of them only as a sign", d.Reiter, d.Zeichen)
 	}
-	for _, l := range [][]string{d.Reiter, d.Menue, d.Aufbau} {
+	for _, l := range [][]string{d.Reiter, d.Menue, d.Aufbau, d.Jetzt} {
 		s := slices.Clone(l)
 		slices.Sort(s)
 		if len(l) == 0 || len(slices.Compact(s)) != len(l) || slices.Contains(l, "") {
 			t.Errorf("%q: empty, or something twice", l)
 		}
 	}
-	if d.Worte["sender"] == "" || d.Worte["drauf"] == "" {
+	if d.Worte["weg"] == "" || d.Worte["drauf"] == "" {
 		t.Errorf("words %q", d.Worte)
 	}
 }

@@ -35,10 +35,12 @@ var displays []byte
 // (ADR 0002 rule 29). Homes draws the Kobo's and the app draws the tablet's;
 // each tests its own page against this.
 type Display struct {
-	Reiter []string          `json:"reiter"` // the tabs, in this order
-	Menue  []string          `json:"menue"`  // what stands behind „Menü“: a device may lack one, never reorder them
-	Worte  map[string]string `json:"worte"`  // what a button is called
-	Aufbau []string          `json:"aufbau"` // the page's parts from the top, where it stands upright
+	Reiter  []string          `json:"reiter"`  // the tabs, in this order
+	Zeichen map[string]string `json:"zeichen"` // a tab that is a sign, and still has its name
+	Menue   []string          `json:"menue"`   // what stands behind „Menü“: a device may lack one, never reorder them
+	Worte   map[string]string `json:"worte"`   // what a button is called
+	Aufbau  []string          `json:"aufbau"`  // the page's parts from the top, where it stands upright
+	Jetzt   []string          `json:"jetzt"`   // the one large thing at the bottom, the first there is
 }
 
 // Displays returns it.
