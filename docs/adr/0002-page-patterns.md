@@ -121,10 +121,15 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
     Design?“). `displays.json` is the one place that says it; Homes (the e-reader's
     picture) and the app (the tablet) each test their own page against it.
 30. **The bottom of a room's page says the one thing that counts now, large.** One
-    of three, in this order: the next timer, what plays, the weather. The timer
+    of two, in this order: the next timer, what plays; with neither, nothing, and the
+    page has the room. The weather is a sign and the degrees in the head, where the
+    room's name was; it opens today, tomorrow and the week, also when somebody asks
+    the voice for it (owner, 2026-12-29: „den namen des raums brauchen wir nicht. Dort
+    könnte man dann wieder gut das wetter darstellen“). The timer
     always stands at the same height; what plays beside it is a thin line above
     it, without buttons. It is read from two metres: digits over a centimetre
-    high, one thing to press. What is already open above is not said again below
+    high, one thing to press. What plays stays there on its own page too, with
+    the volume above it and above that the chapters, the songs or the choice
     (owner, 2026-12-29: „der nächste timer ist immer sehr klein, obwohl er doch
     gerade sehr wichtig ist“). The room's own lamps, blinds and plugs are a tab;
     doors, garage and locks are never on a display.
