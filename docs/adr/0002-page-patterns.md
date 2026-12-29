@@ -113,6 +113,13 @@ as often as from Homes' start page, and wants to see each time that he is in Hom
 28. **A decision says the benefit first.** Its title is what the person gains or
     loses; version, number and service are one quiet line below. Who asks and
     whether it can be taken back is said on the card, not behind „Mehr“.
+29. **One room's page, whatever shows it.** A tablet and an e-reader have the same
+    tabs with the same words in the same order, always at the same place, and the
+    same parts from the top. More room shows more at once, it never moves a tab or
+    renames one. What a device cannot do is left out, not replaced (owner,
+    2026-12-29: „Können wir Tablet und Kobo nicht näher zusammen bringen vom
+    Design?“). `displays.json` is the one place that says it; Homes (the e-reader's
+    picture) and the app (the tablet) each test their own page against it.
 
 The app checks 16 to 18 on its real screens (`ReiterTest`, `KopfTest`,
 `scripts/einmal.py`): a rule without a check is a wish.

@@ -6,6 +6,7 @@ package gestaltung
 
 import (
 	_ "embed"
+	"encoding/json"
 	"html/template"
 )
 
@@ -26,3 +27,24 @@ var CSS = Tokens + "\n" + Components
 // Style returns CSS typed for html/template, so it can be placed inside a
 // <style> element without being escaped.
 func Style() template.CSS { return template.CSS(CSS) }
+
+//go:embed displays.json
+var displays []byte
+
+// Display is what a room's page has in common on every device that shows it
+// (ADR 0002 rule 29). Homes draws the Kobo's and the app draws the tablet's;
+// each tests its own page against this.
+type Display struct {
+	Reiter []string          `json:"reiter"` // the tabs, in this order
+	Menue  []string          `json:"menue"`  // what stands behind „Menü“: a device may lack one, never reorder them
+	Worte  map[string]string `json:"worte"`  // what a button is called
+	Aufbau []string          `json:"aufbau"` // the page's parts from the top, where it stands upright
+}
+
+// Displays returns it.
+func Displays() (d Display) {
+	if err := json.Unmarshal(displays, &d); err != nil {
+		panic(err) // embedded, and read by this package's test
+	}
+	return d
+}
