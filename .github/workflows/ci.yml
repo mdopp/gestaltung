@@ -19,7 +19,7 @@ jobs:
       - name: tests and WCAG AA contrast check
         run: go test -count=1 ./...
       - name: shellcheck
-        run: shellcheck scripts/*.sh
+        run: shellcheck scripts/sync.sh # pins.sh is a copy, checked where it comes from (mdopp/laib)
       - name: every action by commit
         run: bash scripts/pins.sh
       - name: preview renders
