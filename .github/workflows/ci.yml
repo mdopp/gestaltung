@@ -9,8 +9,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
       - name: gofmt
@@ -19,6 +19,8 @@ jobs:
       - name: tests and WCAG AA contrast check
         run: go test -count=1 ./...
       - name: shellcheck
-        run: shellcheck scripts/*.sh
+        run: shellcheck scripts/sync.sh # pins.sh is a copy, checked where it comes from (mdopp/laib)
+      - name: every action by commit
+        run: bash scripts/pins.sh
       - name: preview renders
         run: go run ./cmd/vorschau > /dev/null
