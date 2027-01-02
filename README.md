@@ -31,3 +31,9 @@ never load it from another service at runtime.
 `go test ./...` runs the WCAG AA contrast check on every text token in both
 themes, and fails if `components.css` carries a colour literal.
 `go run ./cmd/vorschau > vorschau.html` writes the German preview page.
+
+## License
+
+Copyright 2026-2027 Michael Dopp. [Apache License 2.0](LICENSE): use it, change it,
+sell it, also without showing your code. Keep the [NOTICE](NOTICE) with its name
+in what you pass on. A contribution comes under the same license.
